@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:53:42Z",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-14T10:26:13Z",
+  "as_of": "2026-12-14",
   "markets": {
     "JP": {
-      "score": 31.8,
+      "score": 31.5,
       "band": 2,
       "band_label": "弱気",
       "n_indicators": 3,
@@ -13,27 +13,23 @@
         {
           "name": "nikkei_vi",
           "label": "日経VI(代理)",
-          "percentile": 17.1,
+          "percentile": 16.5,
           "invert": true
         },
         {
           "name": "n225_mom125",
           "label": "日経225 vs 125日線",
-          "percentile": 2.2,
+          "percentile": 5.0,
           "invert": false
         },
         {
           "name": "usdjpy_mom20",
           "label": "USD/JPY 20日モメンタム",
-          "percentile": 66.1,
+          "percentile": 73.4,
           "invert": false
         }
       ],
       "history": [
-        {
-          "date": "2026-08-10",
-          "score": 24.9
-        },
         {
           "date": "2026-08-11",
           "score": 25.8
@@ -389,6 +385,10 @@
         {
           "date": "2026-12-11",
           "score": 31.8
+        },
+        {
+          "date": "2026-12-14",
+          "score": 31.5
         }
       ]
     },
@@ -776,10 +776,10 @@
       ]
     },
     "GLOBAL": {
-      "score": 21.0,
+      "score": 20.9,
       "band": 2,
       "band_label": "弱気",
-      "jp": 31.8,
+      "jp": 31.5,
       "us": 10.2
     }
   }
