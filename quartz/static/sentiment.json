@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T01:49:22Z",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T03:39:53Z",
+  "as_of": "2026-12-22",
   "markets": {
     "JP": {
-      "score": 34.3,
+      "score": 36.5,
       "band": 2,
       "band_label": "弱気",
       "n_indicators": 3,
@@ -13,13 +13,13 @@
         {
           "name": "nikkei_vi",
           "label": "日経VI(代理)",
-          "percentile": 29.2,
+          "percentile": 34.7,
           "invert": true
         },
         {
           "name": "n225_mom125",
           "label": "日経225 vs 125日線",
-          "percentile": 11.1,
+          "percentile": 11.9,
           "invert": false
         },
         {
@@ -30,10 +30,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-08-18",
-          "score": 30.8
-        },
         {
           "date": "2026-08-19",
           "score": 30.3
@@ -389,315 +385,309 @@
         {
           "date": "2026-12-21",
           "score": 34.3
+        },
+        {
+          "date": "2026-12-22",
+          "score": 36.5
         }
       ]
     },
     "US": {
-      "score": 14.5,
+      "score": 13.9,
       "band": 1,
       "band_label": "悲壮",
-      "n_indicators": 3,
+      "n_indicators": 2,
       "stale": false,
       "components": [
         {
-          "name": "vix",
-          "label": "VIX",
-          "percentile": 49.3,
-          "invert": true
-        },
-        {
           "name": "spx_mom125",
           "label": "S&P500 vs 125日線",
-          "percentile": 13.1,
+          "percentile": 16.3,
           "invert": false
         },
         {
           "name": "stocks_vs_bonds",
           "label": "株 vs 債 20日リターン差",
-          "percentile": 52.8,
+          "percentile": 92.7,
           "invert": false
         }
       ],
       "history": [
         {
-          "date": "2026-08-17",
-          "score": 83.5
-        },
-        {
           "date": "2026-08-18",
-          "score": 81.7
+          "score": 82.4
         },
         {
           "date": "2026-08-19",
-          "score": 80.0
+          "score": 80.9
         },
         {
           "date": "2026-08-20",
-          "score": 75.9
+          "score": 77.4
         },
         {
           "date": "2026-08-21",
-          "score": 72.9
+          "score": 74.9
         },
         {
           "date": "2026-08-24",
-          "score": 70.3
+          "score": 73.0
         },
         {
           "date": "2026-08-25",
-          "score": 70.5
+          "score": 73.7
         },
         {
           "date": "2026-08-26",
-          "score": 70.7
+          "score": 74.4
         },
         {
           "date": "2026-08-27",
-          "score": 73.2
+          "score": 77.4
         },
         {
           "date": "2026-08-28",
-          "score": 73.3
+          "score": 78.2
         },
         {
           "date": "2026-08-31",
-          "score": 72.6
+          "score": 78.1
         },
         {
           "date": "2026-09-01",
-          "score": 68.0
+          "score": 75.1
         },
         {
           "date": "2026-09-02",
-          "score": 64.4
+          "score": 72.4
         },
         {
           "date": "2026-09-03",
-          "score": 62.2
+          "score": 70.6
         },
         {
           "date": "2026-09-04",
-          "score": 59.6
+          "score": 68.2
         },
         {
           "date": "2026-09-07",
-          "score": 58.3
+          "score": 66.8
         },
         {
           "date": "2026-09-08",
-          "score": 58.9
+          "score": 67.0
         },
         {
           "date": "2026-09-09",
-          "score": 56.4
+          "score": 64.5
         },
         {
           "date": "2026-09-10",
-          "score": 49.9
+          "score": 59.1
         },
         {
           "date": "2026-09-11",
-          "score": 48.0
+          "score": 58.0
         },
         {
           "date": "2026-09-14",
-          "score": 44.1
+          "score": 54.8
         },
         {
           "date": "2026-09-15",
-          "score": 41.4
+          "score": 51.7
         },
         {
           "date": "2026-09-16",
-          "score": 39.7
+          "score": 50.5
         },
         {
           "date": "2026-09-17",
-          "score": 43.7
+          "score": 53.5
         },
         {
           "date": "2026-09-18",
-          "score": 45.8
+          "score": 54.7
         },
         {
           "date": "2026-09-21",
-          "score": 51.9
+          "score": 59.9
         },
         {
           "date": "2026-09-22",
-          "score": 59.3
+          "score": 66.3
         },
         {
           "date": "2026-09-23",
-          "score": 65.7
+          "score": 70.7
         },
         {
           "date": "2026-09-24",
-          "score": 67.7
+          "score": 71.1
         },
         {
           "date": "2026-09-25",
-          "score": 69.1
+          "score": 69.5
         },
         {
           "date": "2026-09-28",
-          "score": 66.6
+          "score": 64.3
         },
         {
           "date": "2026-09-29",
-          "score": 63.3
+          "score": 58.5
         },
         {
           "date": "2026-09-30",
-          "score": 60.9
+          "score": 54.0
         },
         {
           "date": "2026-10-01",
-          "score": 58.6
+          "score": 49.6
         },
         {
           "date": "2026-10-02",
-          "score": 57.1
+          "score": 47.8
         },
         {
           "date": "2026-10-05",
-          "score": 58.8
+          "score": 48.8
         },
         {
           "date": "2026-10-06",
-          "score": 62.0
+          "score": 51.4
         },
         {
           "date": "2026-10-07",
-          "score": 65.1
+          "score": 53.9
         },
         {
           "date": "2026-10-08",
-          "score": 67.4
+          "score": 56.0
         },
         {
           "date": "2026-10-09",
-          "score": 68.8
+          "score": 57.0
         },
         {
           "date": "2026-10-12",
-          "score": 68.8
+          "score": 57.1
         },
         {
           "date": "2026-10-13",
-          "score": 67.5
+          "score": 55.7
         },
         {
           "date": "2026-10-14",
-          "score": 63.2
+          "score": 51.8
         },
         {
           "date": "2026-10-15",
-          "score": 60.0
+          "score": 49.1
         },
         {
           "date": "2026-10-16",
-          "score": 51.6
+          "score": 42.0
         },
         {
           "date": "2026-10-19",
-          "score": 44.2
+          "score": 35.8
         },
         {
           "date": "2026-10-20",
-          "score": 37.8
+          "score": 30.5
         },
         {
           "date": "2026-10-21",
-          "score": 36.0
+          "score": 29.2
         },
         {
           "date": "2026-10-22",
-          "score": 30.4
+          "score": 24.8
         },
         {
           "date": "2026-10-23",
-          "score": 28.6
+          "score": 23.4
         },
         {
           "date": "2026-10-26",
-          "score": 27.4
+          "score": 22.5
         },
         {
           "date": "2026-10-27",
-          "score": 26.3
+          "score": 22.2
         },
         {
           "date": "2026-10-28",
-          "score": 24.9
+          "score": 21.7
         },
         {
           "date": "2026-10-29",
-          "score": 26.9
+          "score": 23.4
         },
         {
           "date": "2026-10-30",
-          "score": 26.5
+          "score": 23.0
         },
         {
           "date": "2026-11-02",
-          "score": 24.2
+          "score": 21.2
         },
         {
           "date": "2026-11-03",
-          "score": 20.9
+          "score": 18.3
         },
         {
           "date": "2026-11-04",
-          "score": 19.9
+          "score": 16.9
         },
         {
           "date": "2026-11-05",
-          "score": 14.8
+          "score": 12.9
         },
         {
           "date": "2026-11-06",
-          "score": 13.0
+          "score": 11.6
         },
         {
           "date": "2026-11-09",
-          "score": 13.5
+          "score": 12.1
         },
         {
           "date": "2026-11-10",
-          "score": 14.0
+          "score": 12.5
         },
         {
           "date": "2026-11-11",
-          "score": 13.3
+          "score": 12.1
         },
         {
           "date": "2026-11-12",
-          "score": 16.7
+          "score": 15.1
         },
         {
           "date": "2026-11-13",
-          "score": 19.8
+          "score": 17.8
         },
         {
           "date": "2026-11-16",
-          "score": 19.3
+          "score": 17.4
         },
         {
           "date": "2026-11-17",
-          "score": 17.7
+          "score": 16.0
         },
         {
           "date": "2026-11-18",
-          "score": 14.2
+          "score": 13.2
         },
         {
           "date": "2026-11-19",
-          "score": 10.7
+          "score": 10.1
         },
         {
           "date": "2026-11-20",
-          "score": 6.5
+          "score": 6.4
         },
         {
           "date": "2026-11-23",
@@ -717,76 +707,80 @@
         },
         {
           "date": "2026-11-27",
-          "score": 5.8
+          "score": 5.4
         },
         {
           "date": "2026-11-30",
-          "score": 7.5
+          "score": 6.7
         },
         {
           "date": "2026-12-01",
-          "score": 11.2
+          "score": 9.8
         },
         {
           "date": "2026-12-02",
-          "score": 15.5
+          "score": 13.3
         },
         {
           "date": "2026-12-03",
-          "score": 19.3
+          "score": 16.3
         },
         {
           "date": "2026-12-04",
-          "score": 21.9
+          "score": 18.4
         },
         {
           "date": "2026-12-07",
-          "score": 22.2
+          "score": 18.6
         },
         {
           "date": "2026-12-08",
-          "score": 20.1
+          "score": 16.9
         },
         {
           "date": "2026-12-09",
-          "score": 17.7
+          "score": 14.9
         },
         {
           "date": "2026-12-10",
-          "score": 13.9
+          "score": 11.9
         },
         {
           "date": "2026-12-11",
-          "score": 10.8
+          "score": 9.4
         },
         {
           "date": "2026-12-14",
-          "score": 8.7
+          "score": 7.6
         },
         {
           "date": "2026-12-15",
-          "score": 6.9
+          "score": 6.1
         },
         {
           "date": "2026-12-16",
-          "score": 5.7
+          "score": 5.1
         },
         {
           "date": "2026-12-17",
-          "score": 8.2
+          "score": 7.1
         },
         {
           "date": "2026-12-18",
-          "score": 14.5
+          "score": 12.0
+        },
+        {
+          "date": "2026-12-21",
+          "score": 13.9
         }
       ]
     },
     "GLOBAL": {
-      "score": 24.4,
+      "score": 25.2,
       "band": 2,
       "band_label": "弱気",
-      "jp": 34.3,
-      "us": 14.5
+      "jp": 36.5,
+      "us": 13.9
     }
   }
 }
