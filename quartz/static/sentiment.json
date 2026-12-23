@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:39:53Z",
-  "as_of": "2026-12-22",
+  "generated_at": "2026-12-23T03:02:53Z",
+  "as_of": "2026-12-23",
   "markets": {
     "JP": {
-      "score": 36.5,
+      "score": 37.5,
       "band": 2,
       "band_label": "弱気",
       "n_indicators": 3,
@@ -13,27 +13,23 @@
         {
           "name": "nikkei_vi",
           "label": "日経VI(代理)",
-          "percentile": 34.7,
+          "percentile": 32.7,
           "invert": true
         },
         {
           "name": "n225_mom125",
           "label": "日経225 vs 125日線",
-          "percentile": 11.9,
+          "percentile": 10.1,
           "invert": false
         },
         {
           "name": "usdjpy_mom20",
           "label": "USD/JPY 20日モメンタム",
-          "percentile": 82.1,
+          "percentile": 77.8,
           "invert": false
         }
       ],
       "history": [
-        {
-          "date": "2026-08-19",
-          "score": 30.3
-        },
         {
           "date": "2026-08-20",
           "score": 29.2
@@ -388,35 +384,29 @@
         },
         {
           "date": "2026-12-22",
-          "score": 36.5
+          "score": 36.0
+        },
+        {
+          "date": "2026-12-23",
+          "score": 37.5
         }
       ]
     },
     "US": {
-      "score": 13.9,
-      "band": 1,
-      "band_label": "悲壮",
-      "n_indicators": 2,
+      "score": 23.7,
+      "band": 2,
+      "band_label": "弱気",
+      "n_indicators": 1,
       "stale": false,
       "components": [
         {
           "name": "spx_mom125",
           "label": "S&P500 vs 125日線",
-          "percentile": 16.3,
-          "invert": false
-        },
-        {
-          "name": "stocks_vs_bonds",
-          "label": "株 vs 債 20日リターン差",
-          "percentile": 92.7,
+          "percentile": 14.7,
           "invert": false
         }
       ],
       "history": [
-        {
-          "date": "2026-08-18",
-          "score": 82.4
-        },
         {
           "date": "2026-08-19",
           "score": 80.9
@@ -771,16 +761,20 @@
         },
         {
           "date": "2026-12-21",
-          "score": 13.9
+          "score": 19.8
+        },
+        {
+          "date": "2026-12-22",
+          "score": 23.7
         }
       ]
     },
     "GLOBAL": {
-      "score": 25.2,
+      "score": 30.6,
       "band": 2,
       "band_label": "弱気",
-      "jp": 36.5,
-      "us": 13.9
+      "jp": 37.5,
+      "us": 23.7
     }
   }
 }
