@@ -1,39 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T03:02:53Z",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24T02:59:42Z",
+  "as_of": "2026-12-24",
   "markets": {
     "JP": {
-      "score": 37.5,
-      "band": 2,
-      "band_label": "弱気",
+      "score": 40.1,
+      "band": 3,
+      "band_label": "中立",
       "n_indicators": 3,
       "stale": false,
       "components": [
         {
           "name": "nikkei_vi",
           "label": "日経VI(代理)",
-          "percentile": 32.7,
+          "percentile": 40.7,
           "invert": true
         },
         {
           "name": "n225_mom125",
           "label": "日経225 vs 125日線",
-          "percentile": 10.1,
+          "percentile": 10.5,
           "invert": false
         },
         {
           "name": "usdjpy_mom20",
           "label": "USD/JPY 20日モメンタム",
-          "percentile": 77.8,
+          "percentile": 80.4,
           "invert": false
         }
       ],
       "history": [
-        {
-          "date": "2026-08-20",
-          "score": 29.2
-        },
         {
           "date": "2026-08-21",
           "score": 28.0
@@ -384,33 +380,39 @@
         },
         {
           "date": "2026-12-22",
-          "score": 36.0
+          "score": 36.4
         },
         {
           "date": "2026-12-23",
-          "score": 37.5
+          "score": 38.4
+        },
+        {
+          "date": "2026-12-24",
+          "score": 40.1
         }
       ]
     },
     "US": {
-      "score": 23.7,
+      "score": 30.4,
       "band": 2,
       "band_label": "弱気",
-      "n_indicators": 1,
+      "n_indicators": 2,
       "stale": false,
       "components": [
         {
           "name": "spx_mom125",
           "label": "S&P500 vs 125日線",
-          "percentile": 14.7,
+          "percentile": 17.9,
+          "invert": false
+        },
+        {
+          "name": "stocks_vs_bonds",
+          "label": "株 vs 債 20日リターン差",
+          "percentile": 71.8,
           "invert": false
         }
       ],
       "history": [
-        {
-          "date": "2026-08-19",
-          "score": 80.9
-        },
         {
           "date": "2026-08-20",
           "score": 77.4
@@ -765,16 +767,20 @@
         },
         {
           "date": "2026-12-22",
-          "score": 23.7
+          "score": 25.6
+        },
+        {
+          "date": "2026-12-23",
+          "score": 30.4
         }
       ]
     },
     "GLOBAL": {
-      "score": 30.6,
+      "score": 35.2,
       "band": 2,
       "band_label": "弱気",
-      "jp": 37.5,
-      "us": 23.7
+      "jp": 40.1,
+      "us": 30.4
     }
   }
 }
