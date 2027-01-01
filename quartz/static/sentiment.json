@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:23:20Z",
-  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T03:29:32Z",
+  "as_of": "2027-01-01",
   "markets": {
     "JP": {
-      "score": 46.2,
+      "score": 46.7,
       "band": 3,
       "band_label": "中立",
       "n_indicators": 1,
@@ -13,15 +13,11 @@
         {
           "name": "usdjpy_mom20",
           "label": "USD/JPY 20日モメンタム",
-          "percentile": 64.9,
+          "percentile": 74.2,
           "invert": false
         }
       ],
       "history": [
-        {
-          "date": "2026-08-28",
-          "score": 30.4
-        },
         {
           "date": "2026-08-31",
           "score": 36.6
@@ -377,11 +373,15 @@
         {
           "date": "2026-12-31",
           "score": 46.2
+        },
+        {
+          "date": "2027-01-01",
+          "score": 46.7
         }
       ]
     },
     "US": {
-      "score": 47.3,
+      "score": 41.3,
       "band": 3,
       "band_label": "中立",
       "n_indicators": 2,
@@ -390,21 +390,17 @@
         {
           "name": "spx_mom125",
           "label": "S&P500 vs 125日線",
-          "percentile": 15.3,
+          "percentile": 11.7,
           "invert": false
         },
         {
           "name": "stocks_vs_bonds",
           "label": "株 vs 債 20日リターン差",
-          "percentile": 28.0,
+          "percentile": 28.4,
           "invert": false
         }
       ],
       "history": [
-        {
-          "date": "2026-08-27",
-          "score": 77.4
-        },
         {
           "date": "2026-08-28",
           "score": 78.2
@@ -759,16 +755,20 @@
         },
         {
           "date": "2026-12-30",
-          "score": 47.3
+          "score": 43.4
+        },
+        {
+          "date": "2026-12-31",
+          "score": 41.3
         }
       ]
     },
     "GLOBAL": {
-      "score": 46.8,
+      "score": 44.0,
       "band": 3,
       "band_label": "中立",
-      "jp": 46.2,
-      "us": 47.3
+      "jp": 46.7,
+      "us": 41.3
     }
   }
 }
